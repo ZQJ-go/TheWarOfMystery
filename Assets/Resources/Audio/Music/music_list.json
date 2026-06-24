@@ -1,0 +1,20 @@
+{
+    "audios": [
+        {
+            "_name": "Nature",
+            "_path": "Audio/Music/Nature"
+        },
+        {
+            "_name": "野兽",
+            "_path": "Audio/Music/野兽"
+        },
+        {
+            "_name": "Back To",
+            "_path": "Audio/Music/Back To"
+        },
+        {
+            "_name": "DeAthY",
+            "_path": "Audio/Music/DeAthY"
+        }
+    ]
+}

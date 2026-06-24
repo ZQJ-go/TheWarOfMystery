@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: HideGroundBorder
+    uniqueID: 1372031255
+    locked: 0
+  - name: Ground
+    uniqueID: 1121129507
+    locked: 0
+  - name: VisibleGroundBorder
+    uniqueID: 878127573
+    locked: 0
+  - name: Resources
+    uniqueID: 3297040243
+    locked: 0
+  - name: Unit
+    uniqueID: 1323785861
+    locked: 0
+  - name: City
+    uniqueID: 2293891087
+    locked: 0
+  - name: Hp
+    uniqueID: 3268713755
+    locked: 0
+  - name: Fog
+    uniqueID: 3577563859
+    locked: 0
+  - name: VisibleResources
+    uniqueID: 1436898117
+    locked: 0
+  - name: VisibleUnit
+    uniqueID: 1451307183
+    locked: 0
+  - name: VisibleCity
+    uniqueID: 236474205
+    locked: 0
+  - name: VisibleHp
+    uniqueID: 1399419915
+    locked: 0
+  - name: Partical
+    uniqueID: 722842281
+    locked: 0
+  - name: UIObject
+    uniqueID: 325260759
+    locked: 0
+  - name: UIText
+    uniqueID: 3466607865
+    locked: 0

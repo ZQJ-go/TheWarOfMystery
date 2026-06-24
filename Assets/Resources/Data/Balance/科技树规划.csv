@@ -1,0 +1,23 @@
+# 科技树规划表（版本：2026-04-24）
+# 字段说明：
+# - prereq_ids：前置节点 id，多个用 "|" 分隔。
+# - impl_status：接入状态，当前 TechContentPanelController 主要通过 Inspector 录入该表信息。
+category,node_id,tech_name,required_level,tech_cost,prereq_ids,requires_blueprint,effect_value,effect_desc,impl_status,备注
+Res,RES_01,基础耕作,1,1,,false,10,粮食采集效率+10%,待录入Inspector,
+Res,RES_02,林木采伐,1,1,,false,10,木材采集效率+10%,待录入Inspector,
+Res,RES_03,矿脉勘探,2,1,RES_01|RES_02,false,10,矿石采集效率+10%,待录入Inspector,
+Res,RES_04,仓储改造,3,1,RES_03,false,20,资源存储上限+20%,待录入Inspector,存储上限系统[待接入]
+Res,RES_05,战时征收,4,1,RES_03,false,15,每回合货币收入+15%,待录入Inspector,经济结算入口[待确认]
+Res,RES_06,资源统筹,5,1,RES_04|RES_05,false,1,每回合额外+1科技点,待录入Inspector,科技点产出逻辑[待接入]
+Arm,ARM_01,近战操典,1,1,,false,8,近战兵攻击+8%,待录入Inspector,
+Arm,ARM_02,远程操典,1,1,,false,8,远程兵攻击+8%,待录入Inspector,
+Arm,ARM_03,重装训练,2,1,ARM_01,false,12,近战兵生命+12%,待录入Inspector,
+Arm,ARM_04,精确校射,2,1,ARM_02,false,1,远程兵射程+1,待录入Inspector,
+Arm,ARM_05,后勤调度,3,1,ARM_03|ARM_04,false,-1,单位移动消耗-1（下限1）,待录入Inspector,
+Arm,ARM_06,联合战术,5,2,ARM_05,false,12,全兵种攻击+12%,待录入Inspector,tech_cost=2 的消耗展示[待确认]
+Arc,ARC_01,城防工学,1,1,,false,15,主城/副城生命+15%,待录入Inspector,
+Arc,ARC_02,扩张学说,2,1,ARC_01,false,1,建筑每回合扩张+1格,待录入Inspector,
+Arc,ARC_03,军营蓝图解析,2,1,ARC_01,true,1,解锁军营高级研究分支,待录入Inspector,依赖蓝图碎片
+Arc,ARC_04,军备标准化,3,1,ARC_03,true,10,军营产兵效率+10%,待录入Inspector,产兵效率系统[待接入]
+Arc,ARC_05,要塞化改造,4,1,ARC_02|ARC_03,false,20,建筑防御系数+20%,待录入Inspector,防御系数系统[待接入]
+Arc,ARC_06,终局动员,6,2,ARC_04|ARC_05,true,1,每回合可额外使用1次道具,待录入Inspector,每回合道具上限联动[待接入]

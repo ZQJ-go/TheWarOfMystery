@@ -1,0 +1,48 @@
+{
+    "audios": [
+        {
+            "_name": "升级音效",
+            "_path": "Audio/SFX/升级音效"
+        },
+        {
+            "_name": "魔法攻击游音效",
+            "_path": "Audio/SFX/魔法攻击游音效"
+        },
+        {
+            "_name": "游戏胜利音效",
+            "_path": "Audio/SFX/游戏胜利音效"
+        },
+        {
+            "_name": "资源采集音效",
+            "_path": "Audio/SFX/资源采集音效"
+        },
+        {
+            "_name": "死亡音效",
+            "_path": "Audio/SFX/死亡音效"
+        },
+        {
+            "_name": "近战攻击音效",
+            "_path": "Audio/SFX/近战攻击音效"
+        },
+        {
+            "_name": "鼠标单击声",
+            "_path": "Audio/SFX/鼠标单击声"
+        },
+        {
+            "_name": "远程弓箭攻击音效",
+            "_path": "Audio/SFX/远程弓箭攻击音效"
+        },
+        {
+            "_name": "远程枪械攻击音效",
+            "_path": "Audio/SFX/远程枪械攻击音效"
+        },
+        {
+            "_name": "游戏失败音效",
+            "_path": "Audio/SFX/游戏失败音效"
+        },
+        {
+            "_name": "分数滚动音效",
+            "_path": "Audio/SFX/分数滚动音效"
+        }
+    ]
+}

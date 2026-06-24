@@ -1,0 +1,14 @@
+# 建筑与单位规划（版本：2026-04-24）
+# section=building: 建筑耐久/扩张/人口等
+# section=unit: 兵种基础作战参数
+section,type,subtype,lv1,lv2,lv3,lv4,lv5,hp,atk,move_cost,atk_range,vision,cost_food,cost_wood,cost_ore,备注
+building,主城,HP,5,10,15,25,35,,,,,,,,,已接入 BuildingHP.csv
+building,副城,HP,3,6,9,12,15,,,,,,,,,已接入 BuildingHP.csv
+building,军营,HP,2,4,6,8,12,,,,,,,,,lv4/lv5 为临时值[待确认]
+building,主城,扩张格数,1,2,3,4,5,,,,,,,,,请与 BuildingExpand.csv 对齐
+building,副城,扩张格数,1,1,2,2,3,,,,,,,,,请与 BuildingExpand.csv 对齐
+building,军营,扩张格数,0,1,1,2,2,,,,,,,,,请与 BuildingExpand.csv 对齐
+unit,半神,近战,,,,, ,160,32,3,1,3,50,35,25,已接入 CloseCombatUnit（通过 BalanceTables）
+unit,半神,远程,,,,, ,110,48,2,2,4,45,40,30,已接入 FarCombatUnit（通过 BalanceTables）
+unit,人类,近战,,,,, ,150,30,3,1,3,45,30,20,当前仅规划，未做种族分兵差异接入
+unit,兽人,远程,,,,, ,120,46,2,2,4,40,35,30,当前仅规划，未做种族分兵差异接入
